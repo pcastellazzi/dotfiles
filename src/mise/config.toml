@@ -1,0 +1,21 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+
+[settings]
+color_theme = "catppuccin"
+disable_hints = ["*"]
+gpg_verify = true
+lockfile = true
+minimum_release_age = "7d"
+paranoid = true
+
+[tools]
+bat = "latest"
+bat-extras = "latest"
+btop = "latest"
+eza = "latest"
+fd = "latest"
+fzf = "latest"
+helix = "latest"
+jq = "latest"
+ripgrep = "latest"
+zoxide = "latest"

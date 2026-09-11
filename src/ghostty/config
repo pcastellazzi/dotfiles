@@ -1,0 +1,13 @@
+command = direct:/usr/bin/fish
+theme = Catppuccin Mocha
+
+font-family = JetBrainsMono Nerd Font
+window-width = 80
+window-height = 24
+
+keybind = alt+arrow_down=goto_split:down
+keybind = alt+arrow_left=goto_split:left
+keybind = alt+arrow_right=goto_split:right
+keybind = alt+arrow_up=goto_split:up
+
+config-file = ?config.local

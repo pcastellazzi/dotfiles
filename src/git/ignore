@@ -1,0 +1,4 @@
+/.helix/
+/.vscode/
+.DS_Store
+.*.swp

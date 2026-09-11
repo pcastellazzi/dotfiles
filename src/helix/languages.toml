@@ -1,0 +1,14 @@
+[[language]]
+name = "bash"
+auto-format = true
+indent = { tab-width = 4, unit = "t" }
+
+[[language]]
+name = "python"
+auto-format = true
+language-servers = ["ruff", "ty"]
+
+[[language]]
+name = "toml"
+auto-format = true
+language-servers = ["tombi"]

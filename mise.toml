@@ -1,0 +1,45 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+
+[bootstrap.packages]
+"apt:fish" = "latest"
+"dnf:fish" = "latest"
+
+[bootstrap.user]
+login_shell = "/usr/bin/fish"
+
+[dotfiles]
+"~/.hushlogin" = "src/hushlogin"
+"~/.ssh" = "src/ssh"
+"~/.vimrc" = "src/vimrc"
+"~/.config/bat" = "src/bat"
+"~/.config/btop" = "src/btop"
+"~/.config/eza" = "src/eza"
+"~/.config/fish" = "src/fish"
+"~/.config/ghostty" = "src/ghostty"
+"~/.config/git" = "src/git"
+"~/.config/helix" = "src/helix"
+"~/.config/mise" = "src/mise"
+"~/bin" = "src/bin"
+
+[settings]
+dotfiles.default_mode = "symlink"
+dotfiles.root = "src/"
+
+[tasks]
+check = "prek run --all-files"
+update = "prek update --cooldown-days 7 --freeze"
+
+[tasks.bootstrap]
+run = [
+  "rm -rf ~/.config/fish/cache.d",
+  '''fish -c "yes | fish_config theme save 'catppuccin-mocha' --color-theme=dark"''',
+]
+
+[tools]
+node = "lts"
+"npm:bash-language-server" = "latest"
+"github:convco/convco" = "latest"
+prek = "latest"
+shellcheck = "latest"
+shfmt = "latest"
+tombi = "latest"

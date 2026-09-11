@@ -1,0 +1,52 @@
+[alias]
+history = log --graph --pretty=format':%C(yellow)%h%Cblue%d%C(green) %s %Creset %an, %ad'
+brlog = log --graph --pretty=format':%h %s' --boundary origin/master...HEAD
+sync = ! git fetch -vaptuf && git checkout master && git pull
+undo = reset --soft HEAD~1
+
+[apply]
+whitespace = warn
+
+[color]
+ui = auto
+diff = auto
+status = auto
+branch = auto
+
+[commit]
+gpgsign = true
+
+[core]
+pager = bat
+
+[difftool]
+tool = vimdiff
+prompt = false
+
+[gpg]
+format = ssh
+
+[gpg "ssh"]
+allowedSignersFile = ~/.config/git/allowed_signatures
+
+[help]
+autocorrect = 0
+
+[init]
+defaultBranch = master
+
+[mergetool]
+tool = vimdiff
+prompt = false
+
+[pull]
+ff = only
+
+[push]
+default = current
+
+[status]
+submodule = 1
+
+[tag]
+gpgsign = true
