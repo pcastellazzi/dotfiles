@@ -21,22 +21,9 @@ pm-flatpak() {
 	flatpak uninstall --assumeyes --unused
 }
 
-pm-homebrew() {
-	command -v brew &>/dev/null || return 0
-	brew update
-	brew upgrade --yes
-	brew autoremove
-	brew cleanup --prune=all --scrub
-}
-
 pm-mise() {
 	command -v mise &>/dev/null || return 0
 	mise upgrade --prune
-}
-
-pm-snap() {
-	command -v snap &>/dev/null || return 0
-	sudo snap refresh
 }
 
 run-package-manager() {
@@ -53,7 +40,6 @@ readarray -t PACKAGE_MANAGERS < <(
 
 case "${1:-ALL}" in
 ALL)
-	echo "${PACKAGE_MANAGERS[@]}"
 	for package_manager in "${PACKAGE_MANAGERS[@]}"; do
 		run-package-manager "${package_manager}"
 	done
