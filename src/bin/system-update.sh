@@ -10,7 +10,7 @@ pm-apt() {
 }
 
 pm-dnf() {
-	:q command -v dnf &>/dev/null || return 0
+	command -v dnf &>/dev/null || return 0
 	sudo dnf --assumeyes makecache
 	sudo dnf --assumeyes upgrade
 }
