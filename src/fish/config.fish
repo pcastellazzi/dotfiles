@@ -21,6 +21,7 @@ fish_add_path (path resolve ~/.local/bin ~/bin)
 
 cache_config mise activate
 cache_config batman --export-env
+cache_config direnv hook fish
 cache_config fzf --fish
 cache_config zoxide init fish
 

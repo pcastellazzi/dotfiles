@@ -11,7 +11,7 @@ paranoid = true
 [tools]
 bat = "latest"
 bat-extras = "latest"
-btop = "latest"
+direnv = "latest"
 eza = "latest"
 fd = "latest"
 fzf = "latest"
