@@ -23,7 +23,8 @@ pm-flatpak() {
 
 pm-mise() {
 	command -v mise &>/dev/null || return 0
-	mise upgrade --prune
+	mise upgrade
+	mise prune --yes
 }
 
 run-package-manager() {

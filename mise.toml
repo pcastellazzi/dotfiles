@@ -27,7 +27,9 @@ dotfiles.root = "src/"
 
 [tasks]
 check = "prek run --all-files"
-update = "prek update --cooldown-days 7 --freeze"
+
+[tasks.update]
+run = ["mise upgrade --no-global", "prek update --cooldown-days 7 --freeze"]
 
 [tasks.bootstrap]
 run = [
@@ -38,7 +40,6 @@ run = [
 [tools]
 node = "lts"
 "npm:bash-language-server" = "latest"
-"github:convco/convco" = "latest"
 prek = "latest"
 shellcheck = "latest"
 shfmt = "latest"
